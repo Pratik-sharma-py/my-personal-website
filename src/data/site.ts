@@ -1,7 +1,7 @@
 export const site = {
   name: "Pratik Sharma",
   initials: "PS",
-  photo: "/myimage.jpg",
+  photo: "/image.jpeg",
   role: "Aspiring AI Engineer",
   tagline: "AI ENGINEER · ML ENTHUSIAST · CEO @ THINKNITI",
   age: "19",
